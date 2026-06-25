@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acervo do Oscar com IA</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🎬 Acervo do Oscar</h1>
+      <p>Descubra filmes premiados e histórias de bastidores.</p>
+    </div>
+    
+    <label for="txtPrompt">Qual o seu interesse hoje?</label>
+    <input type="text" id="txtPrompt" placeholder="Ex: Ficção Científica, Animação, Spielberg...">
+    
+    <button onclick="buscarFilme()">Consultar Acervo</button>
+    
+    <div class="resposta-container">
+      <h3>Sua Recomendação:</h3>
+      <div id="txtResposta">
+        Aguardando sua consulta...
+      </div>
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
