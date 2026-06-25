@@ -1,0 +1,24 @@
+{
+  "name": "atividade-integradora",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "jest": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dior05/Atividade-integradora-Di-rgenes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dior05/Atividade-integradora-Di-rgenes/issues"
+  },
+  "homepage": "https://github.com/dior05/Atividade-integradora-Di-rgenes#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
