@@ -1,4 +1,4 @@
-const API_KEY = "AQ.Ab8RN6KvxLvuA28S-5Yyon1_w2ZbMfjBiqndc2ir7XApw-sKVg"; 
+const API_KEY = "chave da API do Gemini 2.5 Flash"; 
 
 function buscarFilme() {
   const inputUsuario = document.getElementById("txtPrompt").value;
