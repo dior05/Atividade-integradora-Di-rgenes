@@ -1,4 +1,4 @@
-const API_KEY = "chave da API do Gemini 2.5 Flash"; 
+const API_KEY = "AQ.Ab8RN6KvxLvuA28S-5Yyon1_w2ZbMfjBiqndc2ir7XApw-sKVg"; 
 
 function buscarFilme() {
   const inputUsuario = document.getElementById("txtPrompt").value;
@@ -55,3 +55,6 @@ function buscarFilme() {
     divResposta.innerText = "Falha de comunicação: " + error.message;
     console.error("Detalhes técnicos da recusa:", error);
   });
+  if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { buscarFilme };
+}
